@@ -1,3 +1,17 @@
+> *2026-11-29:* Milestone M4 was dropped before its first agent pull
+> request on `svc-hello`. The controls in this repository were built and
+> probed. The L1 switch-on, which edits `svc-hello`'s rulesets, never
+> happened. The detector's and the scorecard's schedules ran; the
+> detector's runs failed, because the ratchet App is not installed on
+> `svc-hello`. The repository is kept as a record of the dropped agent work
+> and is no longer developed. The text below was written while the controls
+> were built, and is not rewritten. Parts of it are out of date: for
+> example, the class file it calls absent is in `classes/`. M4's closing
+> entry is
+> [m4-factory-slice.md](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/build-log/m4-factory-slice.md),
+> and the decision is
+> [ADR-0025](https://github.com/platform-factory/platform-factory-concept/blob/main/docs/adr/0025-the-agent-layer-is-not-pursued.md).
+
 # factory-controls
 
 The machinery that holds one change class on its rung of the autonomy
